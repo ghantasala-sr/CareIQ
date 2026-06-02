@@ -1,0 +1,5 @@
+[
+  {"doc_id":"CMS-DM-2026","source":"CMS Diabetes Management Coverage 2026","payer":"medicare","procedure_code":"DSMES","last_updated":"2026-01-15","content":"Medicare covers diabetes self-management education and medical nutrition therapy when ordered by an eligible clinician and documented with diagnosis, treatment plan, and education need."},
+  {"doc_id":"MA-MRI-2026","source":"Medicare Advantage Imaging Prior Authorization 2026","payer":"medicare_advantage","procedure_code":"MRI","last_updated":"2026-02-01","content":"Advanced imaging commonly requires prior authorization. Documentation should include indication, conservative management when appropriate, red flags, prior imaging, exam findings, and how the result will change management."},
+  {"doc_id":"CMS-HF-READMIT-2026","source":"CMS Heart Failure Readmission Program 2026","payer":"medicare","procedure_code":"HF-FOLLOWUP","last_updated":"2026-01-20","content":"Heart failure readmissions within 30 days are a monitored quality measure. Timely follow-up, medication reconciliation, and documented outreach are recommended care management actions."}
+]
